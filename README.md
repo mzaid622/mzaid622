@@ -1,8 +1,8 @@
 ## 💡 About Me  
 
 Hi there! 👋  
-I’m **Zaid Mughal**, a **Data Science enthusiast** with a strong foundation in **Python, data analysis, and visualization**.  
-Currently in my **7th semester of BS Computer Science**, I’m passionate about:  
+I’m **Zaid Mughal**, a **Data Science enthusiast** with a strong foundation in **Python,Machine Learning ,data analysis, and visualization**.  
+Currently in my **8th semester of BS Computer Science**, I’m passionate about:  
 
 - 📊 **Transforming data into actionable insights**  
 - 🤖 **Building Machine Learning models**  
