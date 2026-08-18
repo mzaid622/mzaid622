@@ -1,8 +1,8 @@
 ## 💡 About Me  
 
 Hi there! 👋  
-I’m **Zaid Mughal**, a **Data Science enthusiast** with a strong foundation in **Python,AI/ Machine Learning , data analysis, Backend Developer ,and visualization**.  
-Completed my degree in **BS Computer Science**, I’m passionate about:  
+I’m **Zaid Mughal**, a **Data Science enthusiast** with a strong foundation in **Python , AI/ Machine Learning , GEN AI ENGINEER, Backend Developer**.  
+Completed my degree in **BS Computer Science** from **UET LAHORE**, I’m passionate about:  
 
 - 📊 **Transforming data into actionable insights**  
 - 🤖 **Building Machine Learning models**  
