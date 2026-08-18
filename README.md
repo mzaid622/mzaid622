@@ -36,13 +36,15 @@ I’m actively building projects in **machine learning**, **data analytics** to 
 
 <h2>📈 GitHub Stats</h2>
 
+
+
 <p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=mzaid622&show_icons=true&layout=compact&theme=radical&cache_seconds=86400" alt="GitHub Stats" />
 
-<img src="https://github-readme-stats.vercel.app/api?username=mzaid622&show_icons=true&count_private=true&layout=compact&theme=radical&cache_seconds=86400" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=mzaid622&layout=compact&theme=radical&cache_seconds=86400" alt="Top Languages" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mzaid622&layout=compact&theme=radical&cache_seconds=86400" />
-
-<img src="https://streak-stats.demolab.com/?user=mzaid622&theme=radical" />
-
+  <img src="https://streak-stats.demolab.com/?user=mzaid622&theme=radical" alt="GitHub Streak" />
 </p>
+
+
 
