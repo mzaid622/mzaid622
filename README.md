@@ -15,6 +15,14 @@ My primary focus is **Python development**, combining backend engineering with A
 - 📊 Working with data analysis and machine learning libraries
 - 🛠️ Improving software development practices and problem-solving skills
 
+### 🌐 Portfolio
+
+<p align="center">
+  <a href="https://personal-portfolio-hwa1zwdn4-master-aacf.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Visit%20My%20Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  </a>
+</p>
+
 ### 💻 Tech Stack
 
 **Programming Languages**
