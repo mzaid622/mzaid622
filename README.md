@@ -50,6 +50,15 @@ My primary focus is **Python development**, combining backend engineering with A
 
 ### 📊 GitHub Statistics
 
+<h2>📈 GitHub Stats</h2>
+
+
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mzaid622&show_icons=true&theme=radical&hide_border=true" height="165" />
-  <img src="https://
+  <img src="https://github-readme-stats.vercel.app/api?username=mzaid622&show_icons=true&layout=compact&theme=radical&cache_seconds=86400" alt="GitHub Stats" />
+
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=mzaid622&layout=compact&theme=radical&cache_seconds=86400" alt="Top Languages" />
+
+  <img src="https://streak-stats.demolab.com/?user=mzaid622&theme=radical" alt="GitHub Streak" />
+</p>
+
