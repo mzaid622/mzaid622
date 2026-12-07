@@ -1,50 +1,55 @@
-## 💡 About Me  
+# 👋 Hi, I'm Zaid Mughal
 
-Hi there! 👋  
-I’m **Zaid Mughal**, a **Data Science enthusiast** with a strong foundation in **Python , AI/ Machine Learning , GEN AI ENGINEER, Backend Developer**.  
-Completed my degree in **BS Computer Science** from **UET LAHORE**, I’m passionate about:  
+### 🐍 Python Backend Developer | Django & DRF | AI/ML Enthusiast
 
-- 📊 **Transforming data into actionable insights**  
-- 🤖 **Building Machine Learning models**  
-- 📈 **Creating impactful data visualizations** 
+I'm a Computer Science graduate from **University of Engineering and Technology (UET), Lahore**, passionate about building backend applications, developing RESTful APIs, and exploring Artificial Intelligence and Machine Learning.
 
-I’m actively building projects in **machine learning**, **data analytics** to prepare for a career as a **Data Scientist**.  
-## 🚀 Technologies & Tools
-<h2 align="center">🚀 Tech Stack</h2>
+My primary focus is **Python development**, combining backend engineering with AI/ML technologies to build practical and intelligent applications.
 
-<div align="center">
+### 🚀 What I'm Working On
 
-### 💻 Programming & Databases
-<img src="https://skillicons.dev/icons?i=python,sqlite,mysql,postgresql&theme=dark" />
+- 🐍 Developing backend applications using **Python and Django**
+- 🔗 Building RESTful APIs with **Django REST Framework (DRF)**
+- 🗄️ Designing and managing relational databases
+- 🤖 Exploring Artificial Intelligence, Machine Learning, and Generative AI
+- 📊 Working with data analysis and machine learning libraries
+- 🛠️ Improving software development practices and problem-solving skills
 
-### 📊 Data Science
-<img src="https://skillicons.dev/icons?i=python&theme=dark" />
-<br>
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-white?style=flat-square&logo=plotly&logoColor=black"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white"/>
+### 💻 Tech Stack
 
-### 🛠 Tools
-<img src="https://skillicons.dev/icons?i=jupyter,vscode,github&theme=dark" />
+**Programming Languages**
 
-</div>
+<img src="https://skillicons.dev/icons?i=python,js" />
 
+**Backend Development**
 
+<img src="https://skillicons.dev/icons?i=django,flask" />
 
+<img src="https://img.shields.io/badge/Django%20REST%20Framework-A30000?style=flat-square&logo=django&logoColor=white" />
 
+**Databases**
 
-<h2>📈 GitHub Stats</h2>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite" />
 
+**AI, Data Science & Machine Learning**
 
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" />
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=plotly&logoColor=white" />
+
+**Tools & Technologies**
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,pycharm,jupyter,postman" />
+
+### 📌 Featured Projects
+
+- **Notes Management App** – A Django application for managing personal notes, categories, and user-specific content.
+- **GemServe** – An AI-powered desktop assistant exploring local LLMs and intelligent file management.
+- **Mess Management System** – A database-driven application for managing mess operations.
+
+### 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mzaid622&show_icons=true&layout=compact&theme=radical&cache_seconds=86400" alt="GitHub Stats" />
-
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=mzaid622&layout=compact&theme=radical&cache_seconds=86400" alt="Top Languages" />
-
-  <img src="https://streak-stats.demolab.com/?user=mzaid622&theme=radical" alt="GitHub Streak" />
-</p>
-
-
-
+  <img src="https://github-readme-stats.vercel.app/api?username=mzaid622&show_icons=true&theme=radical&hide_border=true" height="165" />
+  <img src="https://
